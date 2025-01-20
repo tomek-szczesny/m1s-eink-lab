@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "libs")(type "KiCad")(uri "${KIPRJMOD}/libs")(options "")(descr ""))
+  (lib (name "m1s-eink-lab")(type "KiCad")(uri "${KIPRJMOD}/libs/m1s-eink-lab.pretty")(options "")(descr ""))
+)

@@ -1,0 +1,11 @@
+(version 1)
+
+(rule sdram_isolation
+   (constraint clearance (min 0.5mm))
+   (condition "A.NetClass == 'SDRAM' && B.Type == 'Zone'"))
+
+(rule bga_fanout
+   (constraint clearance (min 0.1mm))
+   (condition "A.enclosedByArea('Cycki')"))
+
+
