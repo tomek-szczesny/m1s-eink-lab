@@ -116,7 +116,7 @@ reg [1:0] offctr = 0;
 
 
 
-assign leds = {si_d3p, dsi_d3n, dsi_d2p, dsi_d2n, dsi_d1p, dsi_d1n, dsi_d0p, dsi_d0n};
+assign leds = {dsi_d3p, dsi_d3n, dsi_d2p, dsi_d2n, dsi_d1p, dsi_d1n, dsi_d0p, dsi_d0n};
 
 endmodule
 
@@ -166,12 +166,12 @@ begin
 	begin
 		if (dp == 0 && dn == 1) state <= 1;
 		if (dp == 0 && dn == 0) state <= 2;
-		bpc <= x;
+		bpc <= 1'bx;
 	end
 	if (state == 2)
 	begin
 		// More preparations if necessary
-		bpc <= x;
+		bpc <= 1'bx;
 		state <= 3;
 	end
 	if (state == 3)
@@ -197,7 +197,7 @@ begin
 	if (state == 7)
 	begin
 		if (dp == 1 && dn == 1) state <= 0;
-		bpc <= x;
+		bpc <= 1'bx;
 	end
 end
 
